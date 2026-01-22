@@ -1,0 +1,6 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4222:4222"
+      - "8222:8222"
